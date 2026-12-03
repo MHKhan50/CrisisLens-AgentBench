@@ -60,7 +60,12 @@ What v0.1 shows:
 - Macro-F1 (in `baselines.md`) is well below micro-F1 for the sub-pillar tasks, so rare labels are where v0.2 has the
   most to gain.
 
-v0.2 trains multilingual encoders (XLM-R) on the document-grouped split and compares them with these baselines.
+## v0.2: XLM-R (in progress)
+
+XLM-R base, fine-tuned with three seeds on all five tasks at once (one sigmoid output per label), on the same
+document-grouped split, scored with the v0.1 procedure. Code: `src/crisislens_agentbench/neural.py`,
+`crisislens humset-xlmr`. Kaggle (GPU T4 x2, Internet on): `notebooks/kaggle_humset_v02.ipynb`, Kaggle name
+**"CrisisLens HumSet XLM-R (GPU)"**. Results will be added here.
 
 ## Critical limitations
 1. Bundled data is fictional and tests software execution only.

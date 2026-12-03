@@ -13,6 +13,7 @@ dependencies = ["pandas>=2.0", "scikit-learn>=1.3,<2.0", "joblib>=1.3,<2.0", "nu
 
 [project.optional-dependencies]
 dev = ["pytest>=7.4,<9.0", "ruff>=0.4"]
+neural = ["torch>=2.3", "transformers>=4.40"]
 
 [project.scripts]
 crisislens = "crisislens_agentbench.cli:main"

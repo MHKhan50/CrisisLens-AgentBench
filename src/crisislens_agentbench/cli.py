@@ -33,6 +33,17 @@ def build_parser():
     bl.add_argument("--limit", type=int, default=None)
     bl.add_argument("--n-boot", type=int, default=1000)
     bl.add_argument("--tasks", default=",".join(["sectors", "pillars_1d", "pillars_2d", "subpillars_1d", "subpillars_2d"]))
+    nx = sub.add_parser("humset-xlmr", help="v0.2: fine-tune XLM-R on the document-grouped split (GPU) and compare.")
+    nx.add_argument("--data-dir", default="data/humset")
+    nx.add_argument("--reports", default="reports")
+    nx.add_argument("--limit", type=int, default=None)
+    nx.add_argument("--n-boot", type=int, default=1000)
+    nx.add_argument("--seeds", default="0,1,2")
+    nx.add_argument("--epochs", type=int, default=2)
+    nx.add_argument("--max-len", type=int, default=256)
+    nx.add_argument("--batch", type=int, default=32)
+    nx.add_argument("--lr", type=float, default=3e-5)
+    nx.add_argument("--model", default="xlm-roberta-base")
     return parser
 
 def main():
@@ -90,6 +101,20 @@ def main():
         md.append(summary_markdown(grouped, "Document-grouped split (no document in two splits)"))
         (out / "baselines.md").write_text("\n".join(md), encoding="utf-8")
         print("\n".join(md))
+    elif args.command == "humset-xlmr":
+        from .benchmark import grouped_resplit, run_all
+        from .humset import TASKS, load
+        from .neural import compare_markdown, run
+        df = grouped_resplit(load(args.data_dir, args.limit), seed=0)   # the v0.1 document-grouped split
+        out = Path(args.reports); out.mkdir(parents=True, exist_ok=True)
+        log = lambda m: print(m, flush=True)
+        summary = run(df, str(out / "xlmr"), seeds=tuple(int(x) for x in args.seeds.split(",")), n_boot=args.n_boot,
+                      log=log, model_name=args.model, epochs=args.epochs, lr=args.lr, batch=args.batch,
+                      max_len=args.max_len)
+        baseline = run_all(df, str(out / "runs"), TASKS, args.n_boot, tag="grouped")   # TF-IDF on the same split
+        md = "# HumSet v0.2: XLM-R vs TF-IDF, document-grouped split\n\n" + compare_markdown(summary, baseline)
+        (out / "xlmr.md").write_text(md, encoding="utf-8")
+        print(md)
 
 if __name__ == "__main__":
     main()
