@@ -60,12 +60,37 @@ What v0.1 shows:
 - Macro-F1 (in `baselines.md`) is well below micro-F1 for the sub-pillar tasks, so rare labels are where v0.2 has the
   most to gain.
 
-## v0.2: XLM-R (in progress)
+## v0.2: XLM-R results
 
 XLM-R base, fine-tuned with three seeds on all five tasks at once (one sigmoid output per label), on the same
 document-grouped split, scored with the v0.1 procedure. Code: `src/crisislens_agentbench/neural.py`,
-`crisislens humset-xlmr`. Kaggle (GPU T4 x2, Internet on): `notebooks/kaggle_humset_v02.ipynb`, Kaggle name
-**"CrisisLens HumSet XLM-R (GPU)"**. Results will be added here.
+`crisislens humset-xlmr`. Kaggle (GPU T4 x2, Internet on, about 55 minutes per seed): `notebooks/kaggle_humset_v02.ipynb`,
+Kaggle name **"CrisisLens HumSet XLM-R (GPU)"**. Run of 4 December 2026, HumSet 2.0.0 (files and checksums in
+[`results/kaggle-2026-12-04-v02/`](results/kaggle-2026-12-04-v02/)).
+
+| Task | TF-IDF micro-F1 | XLM-R micro-F1 (3-seed ensemble) | Single seeds (mean ± SD) | TF-IDF macro-F1 | XLM-R macro-F1 |
+|---|---|---|---|---|---|
+| sectors | 0.716 [0.703, 0.728] | 0.740 [0.727, 0.751] | 0.731 ± 0.002 | 0.707 | 0.715 |
+| pillars_1d | 0.618 [0.601, 0.635] | 0.629 [0.611, 0.647] | 0.617 ± 0.003 | 0.591 | 0.590 |
+| pillars_2d | 0.655 [0.639, 0.672] | 0.689 [0.672, 0.705] | 0.686 ± 0.000 | 0.581 | 0.625 |
+| subpillars_1d | 0.566 [0.549, 0.584] | 0.537 [0.519, 0.555] | 0.527 ± 0.003 | 0.474 | 0.345 |
+| subpillars_2d | 0.534 [0.517, 0.551] | 0.534 [0.518, 0.550] | 0.528 ± 0.003 | 0.393 | 0.366 |
+
+The TF-IDF baseline was rerun in the same notebook and is within 0.003 of the v0.1 table.
+
+What v0.2 shows:
+- XLM-R is ahead on the coarse tasks: +0.024 micro-F1 on sectors and +0.034 on pillars_2d. The two
+  intervals only just overlap, so the gain is likely but not yet shown by a paired test.
+- It is not ahead on the fine-grained tasks: level on subpillars_2d and 0.029 behind on subpillars_1d. Macro-F1
+  shows why: on subpillars_1d (36 labels) it falls from 0.474 to 0.345, so the rare labels are lost. A larger
+  model does not fix the v0.1 weakness by itself.
+- It narrows the Spanish gap on sectors (Spanish 0.726 against 0.677 for TF-IDF; English 0.743 against 0.726),
+  but much less on the sub-pillars.
+- Seeds agree closely (SD ≤ 0.003); the ensemble adds 0.003 to 0.012 over a single seed.
+
+Next (runs in progress): the same setup with 4 epochs instead of 2, to test whether the rare sub-pillar labels need
+longer training (`notebooks/kaggle_humset_v03.ipynb`), and multilingual BERT in place of XLM-R, to compare encoders
+(`notebooks/kaggle_humset_mbert.ipynb`).
 
 ## Critical limitations
 1. Bundled data is fictional and tests software execution only.
