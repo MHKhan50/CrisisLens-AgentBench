@@ -104,7 +104,7 @@ def main():
     elif args.command == "humset-xlmr":
         from .benchmark import grouped_resplit, run_all
         from .humset import TASKS, load
-        from .neural import compare_markdown, run
+        from .neural import compare_markdown, model_label, run
         df = grouped_resplit(load(args.data_dir, args.limit), seed=0)   # the v0.1 document-grouped split
         out = Path(args.reports); out.mkdir(parents=True, exist_ok=True)
         log = lambda m: print(m, flush=True)
@@ -112,7 +112,9 @@ def main():
                       log=log, model_name=args.model, epochs=args.epochs, lr=args.lr, batch=args.batch,
                       max_len=args.max_len)
         baseline = run_all(df, str(out / "runs"), TASKS, args.n_boot, tag="grouped")   # TF-IDF on the same split
-        md = "# HumSet v0.2: XLM-R vs TF-IDF, document-grouped split\n\n" + compare_markdown(summary, baseline)
+        label = model_label(args.model)
+        md = (f"# HumSet: {label} ({args.epochs} epochs) vs TF-IDF, document-grouped split\n\n"
+              + compare_markdown(summary, baseline, label))
         (out / "xlmr.md").write_text(md, encoding="utf-8")
         print(md)
 

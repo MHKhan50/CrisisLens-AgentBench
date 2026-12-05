@@ -184,10 +184,15 @@ def run(df: pd.DataFrame, out_dir: str, seeds=(0, 1, 2), n_boot: int = 1000, log
     return summary
 
 
-def compare_markdown(summary: dict, baseline: dict) -> str:
-    """Table: TF-IDF baseline vs XLM-R ensemble on the document-grouped split, per task."""
-    rows = ["| Task | TF-IDF micro-F1 | XLM-R micro-F1 (3-seed ensemble) | Seeds (mean ± SD) | TF-IDF macro-F1 | "
-            "XLM-R macro-F1 |", "|---|---|---|---|---|---|"]
+def model_label(model_name: str) -> str:
+    names = {"xlm-roberta-base": "XLM-R", "bert-base-multilingual-cased": "mBERT"}
+    return names.get(model_name.split("/")[-1], model_name.split("/")[-1])
+
+
+def compare_markdown(summary: dict, baseline: dict, label: str = "XLM-R") -> str:
+    """Table: TF-IDF baseline vs the fine-tuned encoder's ensemble on the document-grouped split, per task."""
+    rows = [f"| Task | TF-IDF micro-F1 | {label} micro-F1 (seed ensemble) | Seeds (mean ± SD) | TF-IDF macro-F1 | "
+            f"{label} macro-F1 |", "|---|---|---|---|---|---|"]
     for task, s in summary["tasks"].items():
         b = baseline.get(task, {}).get("tfidf_lr", {})
         e = s["ensemble"]; sm = s["seeds_micro_f1"]
@@ -196,7 +201,7 @@ def compare_markdown(summary: dict, baseline: dict) -> str:
                     f"{np.mean(sm):.3f} ± {np.std(sm, ddof=1) if len(sm) > 1 else 0:.3f} | "
                     f"{b.get('macro_f1', float('nan')):.3f} | {e['macro_f1']:.3f} |")
     langs = sorted({l for s in summary["tasks"].values() for l in s["ensemble"]["by_language_micro"]})
-    rows += ["", "Micro-F1 per language, XLM-R ensemble (TF-IDF in brackets):", "",
+    rows += ["", f"Micro-F1 per language, {label} ensemble (TF-IDF in brackets):", "",
              "| Task | " + " | ".join(langs) + " |", "|---|" + "---|" * len(langs)]
     for task, s in summary["tasks"].items():
         bl = baseline.get(task, {}).get("tfidf_lr", {}).get("by_language_micro", {})

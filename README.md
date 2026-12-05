@@ -88,9 +88,34 @@ What v0.2 shows:
   but much less on the sub-pillars.
 - Seeds agree closely (SD ≤ 0.003); the ensemble adds 0.003 to 0.012 over a single seed.
 
-Next (runs in progress): the same setup with 4 epochs instead of 2, to test whether the rare sub-pillar labels need
-longer training (`notebooks/kaggle_humset_v03.ipynb`), and multilingual BERT in place of XLM-R, to compare encoders
-(`notebooks/kaggle_humset_mbert.ipynb`).
+## v0.3: training length and a second encoder
+
+Same split, data (HumSet 2.0.0, same checksums) and scoring; three seeds each. Runs of 4 December 2026:
+XLM-R base for 4 epochs instead of 2 (`notebooks/kaggle_humset_v03.ipynb`, about 100 minutes per seed) and
+multilingual BERT for 2 epochs (`notebooks/kaggle_humset_mbert.ipynb`). Reports in
+[`results/kaggle-2026-12-04-xlmr-4ep/`](results/kaggle-2026-12-04-xlmr-4ep/) and
+[`results/kaggle-2026-12-04-mbert/`](results/kaggle-2026-12-04-mbert/).
+
+Micro-F1 of the seed ensemble (macro-F1 in brackets); 95% bootstrap intervals in the reports.
+
+| Task | TF-IDF | XLM-R, 2 epochs | mBERT, 2 epochs | **XLM-R, 4 epochs** |
+|---|---|---|---|---|
+| sectors | 0.716 (0.707) | 0.740 (0.715) | 0.747 (0.724) | **0.763** (0.745) |
+| pillars_1d | 0.618 (0.591) | 0.629 (0.590) | 0.652 (0.612) | **0.665** (0.636) |
+| pillars_2d | 0.655 (0.581) | 0.689 (0.625) | 0.698 (0.635) | **0.707** (0.654) |
+| subpillars_1d | 0.566 (**0.474**) | 0.537 (0.345) | 0.564 (0.373) | **0.578** (0.432) |
+| subpillars_2d | 0.534 (0.393) | 0.534 (0.366) | 0.555 (0.383) | **0.578** (**0.415**) |
+
+What v0.3 shows:
+- **v0.2 under-trained XLM-R.** Two more epochs raise micro-F1 by 0.018 to 0.044 on every task. XLM-R at 4 epochs
+  is now ahead of TF-IDF on all five tasks; on four of them (all but subpillars_1d) the 95% intervals do not overlap.
+- **Rare labels are still the weak point.** On subpillars_1d (36 labels) macro-F1 is 0.432 against 0.474 for TF-IDF:
+  the encoder wins on frequent labels and still loses rare ones. Class weighting or per-label thresholds are next.
+- **Spanish still lags** (pillars_1d: Spanish 0.549, English 0.692, French 0.722).
+- mBERT at 2 epochs beats XLM-R at 2 epochs on every task, but XLM-R at 4 epochs beats both. The encoders are
+  therefore compared only at equal, short training here; which is better once both have converged is not tested
+  (mBERT at 4 epochs was not run).
+- Seeds agree closely (SD ≤ 0.007).
 
 ## Critical limitations
 1. Bundled data is fictional and tests software execution only.
