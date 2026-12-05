@@ -117,6 +117,39 @@ What v0.3 shows:
   (mBERT at 4 epochs was not run).
 - Seeds agree closely (SD ≤ 0.007).
 
+## v0.4: class weighting for rare labels
+
+Same split, data (same checksums), seeds 0–2, 4 epochs and validation-chosen per-label thresholds as v0.3. The only
+change is a positive-class weight of √(negatives/positives) per label, clipped to [1, 30], in the loss (`--pos-weight
+sqrt`; `notebooks/kaggle_humset_v04_weighted.ipynb`). Run of 5 December 2026; reports in
+[`results/kaggle-2026-12-05-v04-weighted/`](results/kaggle-2026-12-05-v04-weighted/).
+
+Seed ensemble, micro-F1 / macro-F1; the 95% bootstrap interval of the weighted macro-F1 is in brackets.
+
+| Task (labels) | TF-IDF | XLM-R 4 ep (v0.3) | XLM-R 4 ep, weighted (v0.4) | Change in macro-F1 |
+|---|---|---|---|---|
+| sectors (11) | 0.716 / 0.707 | 0.763 / 0.745 | 0.753 / 0.744 [0.728, 0.757] | −0.001 |
+| pillars_1d (7) | 0.618 / 0.591 | 0.665 / 0.636 | 0.658 / 0.635 [0.614, 0.654] | −0.001 |
+| pillars_2d (6) | 0.655 / 0.581 | 0.707 / 0.654 | 0.701 / 0.654 [0.627, 0.679] | 0.000 |
+| subpillars_1d (36) | 0.566 / 0.474 | 0.578 / 0.432 | 0.573 / **0.494** [0.470, 0.510] | **+0.062** |
+| subpillars_2d (19) | 0.534 / 0.393 | 0.578 / 0.415 | 0.565 / **0.459** [0.435, 0.484] | **+0.044** |
+
+What v0.4 shows:
+- **Weighting fixes the rare-label weakness.** On the two fine-grained tasks, macro-F1 rises by 0.044 and 0.062, and
+  on subpillars_1d the encoder no longer trails TF-IDF (0.494 against 0.474, though the interval still includes
+  0.474). The v0.3 values lie below both new intervals.
+- **The cost is small and on frequent labels.** Micro-F1 falls by 0.005 to 0.013 on every task. On the coarse tasks
+  macro-F1 is unchanged.
+- **Some labels are still almost never found**, for example "Shock/Event → Mitigating Factors" (F1 0.01),
+  "At Risk → Number Of People At Risk" (0.00) and "Priority Interventions → Expressed By Population" (0.10). These
+  need more data or label merging, not loss weights.
+- **Spanish still lags** on fine-grained labels (subpillars_1d micro-F1: Spanish 0.423, English 0.607, French 0.624).
+- The comparison with v0.3 is between separate runs, not a paired test on the same predictions. Seeds agree closely
+  (SD ≤ 0.016).
+
+Which setting to use depends on the goal: unweighted training for the best overall (micro) score, weighted training
+when the rare categories matter, as they usually do in humanitarian analysis.
+
 ## Critical limitations
 1. Bundled data is fictional and tests software execution only.
 2. Synthetic metrics are not evidence of real-world accuracy.
