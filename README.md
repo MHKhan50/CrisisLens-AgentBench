@@ -114,7 +114,7 @@ What v0.3 shows:
 - **Spanish still lags** (pillars_1d: Spanish 0.549, English 0.692, French 0.722).
 - mBERT at 2 epochs beats XLM-R at 2 epochs on every task, but XLM-R at 4 epochs beats both. The encoders are
   therefore compared only at equal, short training here; which is better once both have converged is not tested
-  (mBERT at 4 epochs was not run).
+  (mBERT at 4 epochs is reported under v0.4).
 - Seeds agree closely (SD ≤ 0.007).
 
 ## v0.4: class weighting for rare labels
@@ -149,6 +149,27 @@ What v0.4 shows:
 
 Which setting to use depends on the goal: unweighted training for the best overall (micro) score, weighted training
 when the rare categories matter, as they usually do in humanitarian analysis.
+
+### mBERT at 4 epochs (unweighted)
+
+Same settings as XLM-R in v0.3 (4 epochs, no class weights), run on 5 December 2026; reports in
+[`results/kaggle-2026-12-05-mbert-4ep/`](results/kaggle-2026-12-05-mbert-4ep/) (files named `mbert_*`).
+
+| Task | XLM-R 4 ep | mBERT 4 ep | XLM-R 4 ep, weighted |
+|---|---|---|---|
+| sectors | 0.763 / 0.745 | **0.765** / **0.747** | 0.753 / 0.744 |
+| pillars_1d | 0.665 / 0.636 | **0.672** / **0.641** | 0.658 / 0.635 |
+| pillars_2d | 0.707 / 0.654 | **0.710** / **0.655** | 0.701 / 0.654 |
+| subpillars_1d | 0.578 / 0.432 | **0.590** / 0.440 | 0.573 / **0.494** |
+| subpillars_2d | 0.578 / 0.415 | **0.585** / 0.428 | 0.565 / **0.459** |
+
+The values are micro-F1 / macro-F1 of the three-seed ensemble.
+
+- At equal training (4 epochs, unweighted), mBERT is slightly ahead of XLM-R on every task and both measures
+  (+0.002 to +0.012 micro-F1). The intervals overlap, so the two encoders are effectively tied here.
+- Class weighting matters more than the choice of encoder for rare labels: weighted XLM-R beats both unweighted
+  models on macro-F1 for the two fine-grained tasks by 0.03–0.05.
+- The natural next run is therefore weighted mBERT.
 
 ## Critical limitations
 1. Bundled data is fictional and tests software execution only.

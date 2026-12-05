@@ -1,0 +1,1502 @@
+{
+  "seed0": {
+    "sectors": {
+      "test": {
+        "micro_f1": 0.7574924832692121,
+        "macro_f1": 0.7328098603355571,
+        "samples_f1": 0.6036080029354105
+      },
+      "validation": {
+        "micro_f1": 0.7550083868721714,
+        "macro_f1": 0.7301583263410695,
+        "samples_f1": 0.6018662887558256
+      },
+      "test_ci": {
+        "micro_f1": [
+          0.7462293054678127,
+          0.768408966953021
+        ],
+        "macro_f1": [
+          0.717524617279969,
+          0.7460562087092517
+        ]
+      },
+      "by_language": {
+        "en": {
+          "micro_f1": 0.7694610778443114,
+          "macro_f1": 0.7475254103375876,
+          "samples_f1": 0.6111357735732954
+        },
+        "es": {
+          "micro_f1": 0.7222389407162203,
+          "macro_f1": 0.6029645177136991,
+          "samples_f1": 0.5955342142263795
+        },
+        "fr": {
+          "micro_f1": 0.759362121483605,
+          "macro_f1": 0.7096554624667509,
+          "samples_f1": 0.5905984992931167
+        }
+      },
+      "per_label_f1": {
+        "Agriculture": 0.6516129032258065,
+        "Cross": 0.6041887031944151,
+        "Education": 0.8514755684567006,
+        "Food Security": 0.8343647615580634,
+        "Health": 0.8290598290598291,
+        "Livelihoods": 0.7067092651757189,
+        "Logistics": 0.41445783132530123,
+        "Nutrition": 0.8032454361054767,
+        "Protection": 0.7540873082757459,
+        "Shelter": 0.7616244849911713,
+        "WASH": 0.8500823723228995
+      },
+      "thresholds": {
+        "Agriculture": 0.25,
+        "Cross": 0.35,
+        "Education": 0.3,
+        "Food Security": 0.55,
+        "Health": 0.4,
+        "Livelihoods": 0.45,
+        "Logistics": 0.35,
+        "Nutrition": 0.4,
+        "Protection": 0.35,
+        "Shelter": 0.5,
+        "WASH": 0.45
+      }
+    },
+    "pillars_1d": {
+      "test": {
+        "micro_f1": 0.6584663120567376,
+        "macro_f1": 0.6227805510894108,
+        "samples_f1": 0.33660824805244494
+      },
+      "validation": {
+        "micro_f1": 0.669187346895303,
+        "macro_f1": 0.6328980719317364,
+        "samples_f1": 0.3502786271224413
+      },
+      "test_ci": {
+        "micro_f1": [
+          0.6410471996496923,
+          0.6768374744776456
+        ],
+        "macro_f1": [
+          0.6026242677344652,
+          0.6411797843059281
+        ]
+      },
+      "by_language": {
+        "en": {
+          "micro_f1": 0.6933175402230777,
+          "macro_f1": 0.6545674429043918,
+          "samples_f1": 0.34493836590779514
+        },
+        "es": {
+          "micro_f1": 0.5233730522456462,
+          "macro_f1": 0.42107306440314074,
+          "samples_f1": 0.2725375282747275
+        },
+        "fr": {
+          "micro_f1": 0.7250211089220377,
+          "macro_f1": 0.6853415255577783,
+          "samples_f1": 0.38247920881096875
+        }
+      },
+      "per_label_f1": {
+        "Casualties": 0.7736486486486487,
+        "Context": 0.608064207911332,
+        "Covid-19": 0.719147005444646,
+        "Displacement": 0.72882096069869,
+        "Humanitarian Access": 0.6048502139800286,
+        "Information And Communication": 0.5283018867924528,
+        "Shock/Event": 0.39663093415007655
+      },
+      "thresholds": {
+        "Casualties": 0.45,
+        "Context": 0.25,
+        "Covid-19": 0.3,
+        "Displacement": 0.35,
+        "Humanitarian Access": 0.35,
+        "Information And Communication": 0.2,
+        "Shock/Event": 0.35
+      }
+    },
+    "pillars_2d": {
+      "test": {
+        "micro_f1": 0.7045538070896395,
+        "macro_f1": 0.6419439823099327,
+        "samples_f1": 0.5228776231308133
+      },
+      "validation": {
+        "micro_f1": 0.7100109354806641,
+        "macro_f1": 0.6749390816927733,
+        "samples_f1": 0.5329016663984525
+      },
+      "test_ci": {
+        "micro_f1": [
+          0.6897998729073308,
+          0.7209389570770203
+        ],
+        "macro_f1": [
+          0.617071221663436,
+          0.6645320111452396
+        ]
+      },
+      "by_language": {
+        "en": {
+          "micro_f1": 0.7268391120895249,
+          "macro_f1": 0.6741340180532065,
+          "samples_f1": 0.5294761517300166
+        },
+        "es": {
+          "micro_f1": 0.6669004207573632,
+          "macro_f1": 0.5272624938805799,
+          "samples_f1": 0.5679592256396697
+        },
+        "fr": {
+          "micro_f1": 0.6961369972122661,
+          "macro_f1": 0.6519904743751997,
+          "samples_f1": 0.4544616767812992
+        }
+      },
+      "per_label_f1": {
+        "At Risk": 0.527816091954023,
+        "Capacities & Response": 0.7527935698882572,
+        "Humanitarian Conditions": 0.7423960273122284,
+        "Impact": 0.6904689248296206,
+        "Priority Interventions": 0.6895200783545543,
+        "Priority Needs": 0.44866920152091255
+      },
+      "thresholds": {
+        "At Risk": 0.3,
+        "Capacities & Response": 0.25,
+        "Humanitarian Conditions": 0.35,
+        "Impact": 0.3,
+        "Priority Interventions": 0.45,
+        "Priority Needs": 0.4
+      }
+    },
+    "subpillars_1d": {
+      "test": {
+        "micro_f1": 0.574867216634648,
+        "macro_f1": 0.43039939170021957,
+        "samples_f1": 0.2566842893863352
+      },
+      "validation": {
+        "micro_f1": 0.5829631274988893,
+        "macro_f1": 0.4575234115455614,
+        "samples_f1": 0.2598107077763827
+      },
+      "test_ci": {
+        "micro_f1": [
+          0.5569724344945467,
+          0.5927597356319364
+        ],
+        "macro_f1": [
+          0.4100006922854443,
+          0.4449874656557288
+        ]
+      },
+      "by_language": {
+        "en": {
+          "micro_f1": 0.6083802615252458,
+          "macro_f1": 0.41934107820095085,
+          "samples_f1": 0.27176566314076483
+        },
+        "es": {
+          "micro_f1": 0.42593694229625223,
+          "macro_f1": 0.24145282673329233,
+          "samples_f1": 0.16731521614310016
+        },
+        "fr": {
+          "micro_f1": 0.6136304742161182,
+          "macro_f1": 0.4556184348159403,
+          "samples_f1": 0.31062544820130794
+        }
+      },
+      "per_label_f1": {
+        "Casualties->Dead": 0.5985815602836879,
+        "Casualties->Injured": 0.29213483146067415,
+        "Casualties->Missing": 0.14705882352941177,
+        "Context->Demography": 0.46262341325811,
+        "Context->Economy": 0.5942622950819673,
+        "Context->Environment": 0.4496124031007752,
+        "Context->Legal & Policy": 0.5929203539823009,
+        "Context->Politics": 0.4577777777777778,
+        "Context->Security & Stability": 0.5655172413793104,
+        "Context->Socio Cultural": 0.22624434389140272,
+        "Covid-19->Cases": 0.8509021842355176,
+        "Covid-19->Contact Tracing": 0.7012987012987013,
+        "Covid-19->Deaths": 0.8921389396709324,
+        "Covid-19->Hospitalization & Care": 0.21212121212121213,
+        "Covid-19->Prevention Campaign": 0.6583850931677019,
+        "Covid-19->Research And Outlook": 0.0,
+        "Covid-19->Restriction Measures": 0.648062015503876,
+        "Covid-19->Testing": 0.7961165048543689,
+        "Covid-19->Vaccination": 0.8835341365461847,
+        "Displacement->Intentions": 0.4631578947368421,
+        "Displacement->Local Integration": 0.3557951482479784,
+        "Displacement->Pull Factors": 0.2222222222222222,
+        "Displacement->Push Factors": 0.6063348416289592,
+        "Displacement->Type/Numbers/Movements": 0.7286012526096033,
+        "Humanitarian Access->People Facing Humanitarian Access Constraints/Humanitarian Access Gaps": 0.2,
+        "Humanitarian Access->Physical Constraints": 0.42424242424242425,
+        "Humanitarian Access->Population To Relief": 0.0,
+        "Humanitarian Access->Relief To Population": 0.28695652173913044,
+        "Information And Communication->Communication Means And Preferences": 0.4509090909090909,
+        "Information And Communication->Information Challenges And Barriers": 0.1951219512195122,
+        "Information And Communication->Knowledge And Info Gaps (Hum)": 0.24806201550387597,
+        "Information And Communication->Knowledge And Info Gaps (Pop)": 0.45555555555555555,
+        "Shock/Event->Hazard & Threats": 0.38055555555555554,
+        "Shock/Event->Mitigating Factors": 0.0,
+        "Shock/Event->Type And Characteristics": 0.3570057581573896,
+        "Shock/Event->Underlying/Aggravating Factors": 0.09056603773584905
+      },
+      "thresholds": {
+        "Casualties->Dead": 0.45,
+        "Casualties->Injured": 0.15,
+        "Casualties->Missing": 0.1,
+        "Context->Demography": 0.2,
+        "Context->Economy": 0.25,
+        "Context->Environment": 0.15,
+        "Context->Legal & Policy": 0.25,
+        "Context->Politics": 0.2,
+        "Context->Security & Stability": 0.25,
+        "Context->Socio Cultural": 0.1,
+        "Covid-19->Cases": 0.65,
+        "Covid-19->Contact Tracing": 0.5,
+        "Covid-19->Deaths": 0.5,
+        "Covid-19->Hospitalization & Care": 0.2,
+        "Covid-19->Prevention Campaign": 0.3,
+        "Covid-19->Research And Outlook": 0.05,
+        "Covid-19->Restriction Measures": 0.5,
+        "Covid-19->Testing": 0.45,
+        "Covid-19->Vaccination": 0.3,
+        "Displacement->Intentions": 0.15,
+        "Displacement->Local Integration": 0.3,
+        "Displacement->Pull Factors": 0.3,
+        "Displacement->Push Factors": 0.3,
+        "Displacement->Type/Numbers/Movements": 0.35,
+        "Humanitarian Access->People Facing Humanitarian Access Constraints/Humanitarian Access Gaps": 0.1,
+        "Humanitarian Access->Physical Constraints": 0.15,
+        "Humanitarian Access->Population To Relief": 0.05,
+        "Humanitarian Access->Relief To Population": 0.1,
+        "Information And Communication->Communication Means And Preferences": 0.15,
+        "Information And Communication->Information Challenges And Barriers": 0.1,
+        "Information And Communication->Knowledge And Info Gaps (Hum)": 0.1,
+        "Information And Communication->Knowledge And Info Gaps (Pop)": 0.35,
+        "Shock/Event->Hazard & Threats": 0.2,
+        "Shock/Event->Mitigating Factors": 0.05,
+        "Shock/Event->Type And Characteristics": 0.3,
+        "Shock/Event->Underlying/Aggravating Factors": 0.05
+      }
+    },
+    "subpillars_2d": {
+      "test": {
+        "micro_f1": 0.5741744066047472,
+        "macro_f1": 0.4160896358843505,
+        "samples_f1": 0.38365479110871054
+      },
+      "validation": {
+        "micro_f1": 0.5846488840500816,
+        "macro_f1": 0.4352823971245451,
+        "samples_f1": 0.4004652799398012
+      },
+      "test_ci": {
+        "micro_f1": [
+          0.5589988818492502,
+          0.5891688879958172
+        ],
+        "macro_f1": [
+          0.3982663480678434,
+          0.44811723314605506
+        ]
+      },
+      "by_language": {
+        "en": {
+          "micro_f1": 0.6071722516166961,
+          "macro_f1": 0.46634804576610556,
+          "samples_f1": 0.39186025915655115
+        },
+        "es": {
+          "micro_f1": 0.5192888292519289,
+          "macro_f1": 0.28979994813404586,
+          "samples_f1": 0.4077081068907102
+        },
+        "fr": {
+          "micro_f1": 0.5602373887240356,
+          "macro_f1": 0.4716149210923826,
+          "samples_f1": 0.33356291943614935
+        }
+      },
+      "per_label_f1": {
+        "At Risk->Number Of People At Risk": 0.0,
+        "At Risk->Risk And Vulnerabilities": 0.5268022181146026,
+        "Capacities & Response->International Response": 0.7171953255425709,
+        "Capacities & Response->Local Response": 0.0,
+        "Capacities & Response->National Response": 0.35714285714285715,
+        "Capacities & Response->People Reached/Response Gaps": 0.49877750611246946,
+        "Capacities & Response->Red Cross/Red Crescent": 0.0,
+        "Humanitarian Conditions->Coping Mechanisms": 0.41200828157349895,
+        "Humanitarian Conditions->Living Standards": 0.649821943361031,
+        "Humanitarian Conditions->Number Of People In Need": 0.3504043126684636,
+        "Humanitarian Conditions->Physical And Mental Well Being": 0.6664943123061013,
+        "Impact->Driver/Aggravating Factors": 0.5273670059535241,
+        "Impact->Impact On People": 0.49795005590756614,
+        "Impact->Impact On Systems, Services And Networks": 0.5547905909351692,
+        "Impact->Number Of People Affected": 0.34408602150537637,
+        "Priority Interventions->Expressed By Humanitarian Staff": 0.6746463547334058,
+        "Priority Interventions->Expressed By Population": 0.03571428571428571,
+        "Priority Needs->Expressed By Humanitarian Staff": 0.36421725239616615,
+        "Priority Needs->Expressed By Population": 0.3121951219512195
+      },
+      "thresholds": {
+        "At Risk->Number Of People At Risk": 0.5,
+        "At Risk->Risk And Vulnerabilities": 0.3,
+        "Capacities & Response->International Response": 0.35,
+        "Capacities & Response->Local Response": 0.05,
+        "Capacities & Response->National Response": 0.15,
+        "Capacities & Response->People Reached/Response Gaps": 0.25,
+        "Capacities & Response->Red Cross/Red Crescent": 0.05,
+        "Humanitarian Conditions->Coping Mechanisms": 0.2,
+        "Humanitarian Conditions->Living Standards": 0.35,
+        "Humanitarian Conditions->Number Of People In Need": 0.15,
+        "Humanitarian Conditions->Physical And Mental Well Being": 0.25,
+        "Impact->Driver/Aggravating Factors": 0.25,
+        "Impact->Impact On People": 0.3,
+        "Impact->Impact On Systems, Services And Networks": 0.3,
+        "Impact->Number Of People Affected": 0.15,
+        "Priority Interventions->Expressed By Humanitarian Staff": 0.6,
+        "Priority Interventions->Expressed By Population": 0.05,
+        "Priority Needs->Expressed By Humanitarian Staff": 0.3,
+        "Priority Needs->Expressed By Population": 0.25
+      }
+    }
+  },
+  "seed1": {
+    "sectors": {
+      "test": {
+        "micro_f1": 0.7554745692273265,
+        "macro_f1": 0.738710667898019,
+        "samples_f1": 0.6012961115958888
+      },
+      "validation": {
+        "micro_f1": 0.7516702382453044,
+        "macro_f1": 0.7321814067798652,
+        "samples_f1": 0.5988940763475255
+      },
+      "test_ci": {
+        "micro_f1": [
+          0.7434306096255313,
+          0.7667100352839733
+        ],
+        "macro_f1": [
+          0.7241674313432057,
+          0.7508820200009366
+        ]
+      },
+      "by_language": {
+        "en": {
+          "micro_f1": 0.7682091282808053,
+          "macro_f1": 0.7542970215920918,
+          "samples_f1": 0.6098064053166925
+        },
+        "es": {
+          "micro_f1": 0.7164179104477612,
+          "macro_f1": 0.5959080945850127,
+          "samples_f1": 0.5897556133290248
+        },
+        "fr": {
+          "micro_f1": 0.7590511860174781,
+          "macro_f1": 0.7311571666321083,
+          "samples_f1": 0.5892260638889095
+        }
+      },
+      "per_label_f1": {
+        "Agriculture": 0.6527050610820244,
+        "Cross": 0.5969515724483889,
+        "Education": 0.8575742325113236,
+        "Food Security": 0.8343815513626834,
+        "Health": 0.8237252231805114,
+        "Livelihoods": 0.7151216507545427,
+        "Logistics": 0.45660377358490567,
+        "Nutrition": 0.8046875,
+        "Protection": 0.7614809540761837,
+        "Shelter": 0.7683741648106904,
+        "WASH": 0.8542116630669546
+      },
+      "thresholds": {
+        "Agriculture": 0.3,
+        "Cross": 0.3,
+        "Education": 0.5,
+        "Food Security": 0.45,
+        "Health": 0.55,
+        "Livelihoods": 0.4,
+        "Logistics": 0.25,
+        "Nutrition": 0.3,
+        "Protection": 0.45,
+        "Shelter": 0.4,
+        "WASH": 0.4
+      }
+    },
+    "pillars_1d": {
+      "test": {
+        "micro_f1": 0.6484444677613976,
+        "macro_f1": 0.6245632827887485,
+        "samples_f1": 0.34572502419372986
+      },
+      "validation": {
+        "micro_f1": 0.6637852130580698,
+        "macro_f1": 0.637673512870239,
+        "samples_f1": 0.36015427044185905
+      },
+      "test_ci": {
+        "micro_f1": [
+          0.6323776927987788,
+          0.6668135169824759
+        ],
+        "macro_f1": [
+          0.6051187415453784,
+          0.6428351877209275
+        ]
+      },
+      "by_language": {
+        "en": {
+          "micro_f1": 0.6837383177570093,
+          "macro_f1": 0.6591452152042468,
+          "samples_f1": 0.3555747441368736
+        },
+        "es": {
+          "micro_f1": 0.5181236673773987,
+          "macro_f1": 0.44776227229383797,
+          "samples_f1": 0.28176757439558175
+        },
+        "fr": {
+          "micro_f1": 0.7120675565241079,
+          "macro_f1": 0.6818905864232191,
+          "samples_f1": 0.3870645088783996
+        }
+      },
+      "per_label_f1": {
+        "Casualties": 0.7939538583929993,
+        "Context": 0.6106723174725487,
+        "Covid-19": 0.7088444157520981,
+        "Displacement": 0.7242582897033158,
+        "Humanitarian Access": 0.596816976127321,
+        "Information And Communication": 0.5405405405405406,
+        "Shock/Event": 0.3968565815324165
+      },
+      "thresholds": {
+        "Casualties": 0.4,
+        "Context": 0.25,
+        "Covid-19": 0.25,
+        "Displacement": 0.35,
+        "Humanitarian Access": 0.3,
+        "Information And Communication": 0.3,
+        "Shock/Event": 0.15
+      }
+    },
+    "pillars_2d": {
+      "test": {
+        "micro_f1": 0.7036472620136137,
+        "macro_f1": 0.6497992634936227,
+        "samples_f1": 0.5194143027543878
+      },
+      "validation": {
+        "micro_f1": 0.7097097766483884,
+        "macro_f1": 0.6741842472791406,
+        "samples_f1": 0.5316442155684088
+      },
+      "test_ci": {
+        "micro_f1": [
+          0.6882142624807394,
+          0.7194443070985254
+        ],
+        "macro_f1": [
+          0.62477067417391,
+          0.6741926016527957
+        ]
+      },
+      "by_language": {
+        "en": {
+          "micro_f1": 0.7263053699579312,
+          "macro_f1": 0.6767328326634704,
+          "samples_f1": 0.5251166536590225
+        },
+        "es": {
+          "micro_f1": 0.6658705517076666,
+          "macro_f1": 0.4974770517714291,
+          "samples_f1": 0.565278634587703
+        },
+        "fr": {
+          "micro_f1": 0.6936485674213585,
+          "macro_f1": 0.66224977443979,
+          "samples_f1": 0.45274218925601256
+        }
+      },
+      "per_label_f1": {
+        "At Risk": 0.5183714001986097,
+        "Capacities & Response": 0.7633235417540915,
+        "Humanitarian Conditions": 0.7360832268662164,
+        "Impact": 0.6905531081742535,
+        "Priority Interventions": 0.7011375387797312,
+        "Priority Needs": 0.48932676518883417
+      },
+      "thresholds": {
+        "At Risk": 0.35,
+        "Capacities & Response": 0.4,
+        "Humanitarian Conditions": 0.4,
+        "Impact": 0.25,
+        "Priority Interventions": 0.65,
+        "Priority Needs": 0.35
+      }
+    },
+    "subpillars_1d": {
+      "test": {
+        "micro_f1": 0.5919812701199882,
+        "macro_f1": 0.43411470099030147,
+        "samples_f1": 0.26166423243595616
+      },
+      "validation": {
+        "micro_f1": 0.6024221453287197,
+        "macro_f1": 0.4627275930955106,
+        "samples_f1": 0.2632643874874343
+      },
+      "test_ci": {
+        "micro_f1": [
+          0.5747340269387582,
+          0.6099380958749498
+        ],
+        "macro_f1": [
+          0.41468995014397336,
+          0.44738044112554926
+        ]
+      },
+      "by_language": {
+        "en": {
+          "micro_f1": 0.6251718044374632,
+          "macro_f1": 0.4249466365796931,
+          "samples_f1": 0.2776265754471031
+        },
+        "es": {
+          "micro_f1": 0.45525291828793774,
+          "macro_f1": 0.26171409884854907,
+          "samples_f1": 0.17353908344037894
+        },
+        "fr": {
+          "micro_f1": 0.6138925294888598,
+          "macro_f1": 0.44059035513886935,
+          "samples_f1": 0.3116904280255595
+        }
+      },
+      "per_label_f1": {
+        "Casualties->Dead": 0.6201342281879194,
+        "Casualties->Injured": 0.23529411764705882,
+        "Casualties->Missing": 0.11594202898550725,
+        "Context->Demography": 0.4837662337662338,
+        "Context->Economy": 0.581858407079646,
+        "Context->Environment": 0.4691358024691358,
+        "Context->Legal & Policy": 0.5759312320916905,
+        "Context->Politics": 0.42424242424242425,
+        "Context->Security & Stability": 0.5665990534144693,
+        "Context->Socio Cultural": 0.2222222222222222,
+        "Covid-19->Cases": 0.8571428571428571,
+        "Covid-19->Contact Tracing": 0.7108433734939759,
+        "Covid-19->Deaths": 0.872791519434629,
+        "Covid-19->Hospitalization & Care": 0.25396825396825395,
+        "Covid-19->Prevention Campaign": 0.717948717948718,
+        "Covid-19->Research And Outlook": 0.03773584905660377,
+        "Covid-19->Restriction Measures": 0.6531204644412192,
+        "Covid-19->Testing": 0.7706422018348624,
+        "Covid-19->Vaccination": 0.8772635814889336,
+        "Displacement->Intentions": 0.3855421686746988,
+        "Displacement->Local Integration": 0.3487179487179487,
+        "Displacement->Pull Factors": 0.2564102564102564,
+        "Displacement->Push Factors": 0.589247311827957,
+        "Displacement->Type/Numbers/Movements": 0.7294236093632016,
+        "Humanitarian Access->People Facing Humanitarian Access Constraints/Humanitarian Access Gaps": 0.20224719101123595,
+        "Humanitarian Access->Physical Constraints": 0.425,
+        "Humanitarian Access->Population To Relief": 0.0,
+        "Humanitarian Access->Relief To Population": 0.2972972972972973,
+        "Information And Communication->Communication Means And Preferences": 0.5643564356435643,
+        "Information And Communication->Information Challenges And Barriers": 0.18666666666666668,
+        "Information And Communication->Knowledge And Info Gaps (Hum)": 0.2882882882882883,
+        "Information And Communication->Knowledge And Info Gaps (Pop)": 0.4692737430167598,
+        "Shock/Event->Hazard & Threats": 0.3863080684596577,
+        "Shock/Event->Mitigating Factors": 0.0,
+        "Shock/Event->Type And Characteristics": 0.3588709677419355,
+        "Shock/Event->Underlying/Aggravating Factors": 0.09389671361502347
+      },
+      "thresholds": {
+        "Casualties->Dead": 0.4,
+        "Casualties->Injured": 0.25,
+        "Casualties->Missing": 0.1,
+        "Context->Demography": 0.3,
+        "Context->Economy": 0.35,
+        "Context->Environment": 0.2,
+        "Context->Legal & Policy": 0.25,
+        "Context->Politics": 0.2,
+        "Context->Security & Stability": 0.35,
+        "Context->Socio Cultural": 0.1,
+        "Covid-19->Cases": 0.45,
+        "Covid-19->Contact Tracing": 0.3,
+        "Covid-19->Deaths": 0.3,
+        "Covid-19->Hospitalization & Care": 0.25,
+        "Covid-19->Prevention Campaign": 0.4,
+        "Covid-19->Research And Outlook": 0.05,
+        "Covid-19->Restriction Measures": 0.45,
+        "Covid-19->Testing": 0.4,
+        "Covid-19->Vaccination": 0.2,
+        "Displacement->Intentions": 0.2,
+        "Displacement->Local Integration": 0.25,
+        "Displacement->Pull Factors": 0.25,
+        "Displacement->Push Factors": 0.25,
+        "Displacement->Type/Numbers/Movements": 0.3,
+        "Humanitarian Access->People Facing Humanitarian Access Constraints/Humanitarian Access Gaps": 0.1,
+        "Humanitarian Access->Physical Constraints": 0.15,
+        "Humanitarian Access->Population To Relief": 0.05,
+        "Humanitarian Access->Relief To Population": 0.2,
+        "Information And Communication->Communication Means And Preferences": 0.25,
+        "Information And Communication->Information Challenges And Barriers": 0.1,
+        "Information And Communication->Knowledge And Info Gaps (Hum)": 0.15,
+        "Information And Communication->Knowledge And Info Gaps (Pop)": 0.3,
+        "Shock/Event->Hazard & Threats": 0.15,
+        "Shock/Event->Mitigating Factors": 0.05,
+        "Shock/Event->Type And Characteristics": 0.3,
+        "Shock/Event->Underlying/Aggravating Factors": 0.1
+      }
+    },
+    "subpillars_2d": {
+      "test": {
+        "micro_f1": 0.5769414006669843,
+        "macro_f1": 0.4284520558553299,
+        "samples_f1": 0.3795625165687957
+      },
+      "validation": {
+        "micro_f1": 0.5886231372153261,
+        "macro_f1": 0.4385127903627579,
+        "samples_f1": 0.3957410994751131
+      },
+      "test_ci": {
+        "micro_f1": [
+          0.561921031230626,
+          0.5932459183340614
+        ],
+        "macro_f1": [
+          0.4103964686251338,
+          0.4614983903385187
+        ]
+      },
+      "by_language": {
+        "en": {
+          "micro_f1": 0.6122398567282159,
+          "macro_f1": 0.47048755220591465,
+          "samples_f1": 0.3896534381190896
+        },
+        "es": {
+          "micro_f1": 0.5130279595478882,
+          "macro_f1": 0.3006558696616732,
+          "samples_f1": 0.39829103140330774
+        },
+        "fr": {
+          "micro_f1": 0.5697577276524645,
+          "macro_f1": 0.4695892743035195,
+          "samples_f1": 0.3298221109077481
+        }
+      },
+      "per_label_f1": {
+        "At Risk->Number Of People At Risk": 0.0,
+        "At Risk->Risk And Vulnerabilities": 0.5281425891181989,
+        "Capacities & Response->International Response": 0.7442842068237777,
+        "Capacities & Response->Local Response": 0.10810810810810811,
+        "Capacities & Response->National Response": 0.3389830508474576,
+        "Capacities & Response->People Reached/Response Gaps": 0.5294117647058824,
+        "Capacities & Response->Red Cross/Red Crescent": 0.0,
+        "Humanitarian Conditions->Coping Mechanisms": 0.42762284196547146,
+        "Humanitarian Conditions->Living Standards": 0.6460340993328392,
+        "Humanitarian Conditions->Number Of People In Need": 0.36981132075471695,
+        "Humanitarian Conditions->Physical And Mental Well Being": 0.6666666666666666,
+        "Impact->Driver/Aggravating Factors": 0.5231889612878498,
+        "Impact->Impact On People": 0.48570367619754923,
+        "Impact->Impact On Systems, Services And Networks": 0.5591591591591591,
+        "Impact->Number Of People Affected": 0.3515625,
+        "Priority Interventions->Expressed By Humanitarian Staff": 0.6942328618063112,
+        "Priority Interventions->Expressed By Population": 0.0,
+        "Priority Needs->Expressed By Humanitarian Staff": 0.4361948955916473,
+        "Priority Needs->Expressed By Population": 0.30303030303030304
+      },
+      "thresholds": {
+        "At Risk->Number Of People At Risk": 0.5,
+        "At Risk->Risk And Vulnerabilities": 0.3,
+        "Capacities & Response->International Response": 0.4,
+        "Capacities & Response->Local Response": 0.05,
+        "Capacities & Response->National Response": 0.25,
+        "Capacities & Response->People Reached/Response Gaps": 0.25,
+        "Capacities & Response->Red Cross/Red Crescent": 0.05,
+        "Humanitarian Conditions->Coping Mechanisms": 0.35,
+        "Humanitarian Conditions->Living Standards": 0.45,
+        "Humanitarian Conditions->Number Of People In Need": 0.25,
+        "Humanitarian Conditions->Physical And Mental Well Being": 0.4,
+        "Impact->Driver/Aggravating Factors": 0.25,
+        "Impact->Impact On People": 0.3,
+        "Impact->Impact On Systems, Services And Networks": 0.35,
+        "Impact->Number Of People Affected": 0.2,
+        "Priority Interventions->Expressed By Humanitarian Staff": 0.65,
+        "Priority Interventions->Expressed By Population": 0.05,
+        "Priority Needs->Expressed By Humanitarian Staff": 0.2,
+        "Priority Needs->Expressed By Population": 0.2
+      }
+    }
+  },
+  "seed2": {
+    "sectors": {
+      "test": {
+        "micro_f1": 0.7518157886390308,
+        "macro_f1": 0.7291618109240597,
+        "samples_f1": 0.601463213190983
+      },
+      "validation": {
+        "micro_f1": 0.7504378283712785,
+        "macro_f1": 0.7271172127768409,
+        "samples_f1": 0.5996089548322666
+      },
+      "test_ci": {
+        "micro_f1": [
+          0.7396133955856009,
+          0.762936845078151
+        ],
+        "macro_f1": [
+          0.714581222302017,
+          0.7425103823026122
+        ]
+      },
+      "by_language": {
+        "en": {
+          "micro_f1": 0.7636420656491741,
+          "macro_f1": 0.743089350305944,
+          "samples_f1": 0.6085532491582706
+        },
+        "es": {
+          "micro_f1": 0.7189036198420974,
+          "macro_f1": 0.5908941881459965,
+          "samples_f1": 0.5929206024286221
+        },
+        "fr": {
+          "micro_f1": 0.7508796622097115,
+          "macro_f1": 0.7128327122455704,
+          "samples_f1": 0.5902358243389936
+        }
+      },
+      "per_label_f1": {
+        "Agriculture": 0.627831715210356,
+        "Cross": 0.5983400887859487,
+        "Education": 0.8558909444985394,
+        "Food Security": 0.8308018368067821,
+        "Health": 0.8247875769118078,
+        "Livelihoods": 0.7100977198697068,
+        "Logistics": 0.4327485380116959,
+        "Nutrition": 0.7883650952858575,
+        "Protection": 0.7576936681995048,
+        "Shelter": 0.7450248756218906,
+        "WASH": 0.8491978609625669
+      },
+      "thresholds": {
+        "Agriculture": 0.25,
+        "Cross": 0.3,
+        "Education": 0.35,
+        "Food Security": 0.45,
+        "Health": 0.4,
+        "Livelihoods": 0.35,
+        "Logistics": 0.25,
+        "Nutrition": 0.3,
+        "Protection": 0.45,
+        "Shelter": 0.6,
+        "WASH": 0.4
+      }
+    },
+    "pillars_1d": {
+      "test": {
+        "micro_f1": 0.6610178877997452,
+        "macro_f1": 0.6272406021755963,
+        "samples_f1": 0.33906427333609834
+      },
+      "validation": {
+        "micro_f1": 0.6650309366332409,
+        "macro_f1": 0.6312902879659804,
+        "samples_f1": 0.34879871635885157
+      },
+      "test_ci": {
+        "micro_f1": [
+          0.6441221069380063,
+          0.6791633192649411
+        ],
+        "macro_f1": [
+          0.6066598877958612,
+          0.6465832008358813
+        ]
+      },
+      "by_language": {
+        "en": {
+          "micro_f1": 0.6945400885391048,
+          "macro_f1": 0.6605042411678494,
+          "samples_f1": 0.3474928457957633
+        },
+        "es": {
+          "micro_f1": 0.5347816038825977,
+          "macro_f1": 0.4348608486823256,
+          "samples_f1": 0.27832613612996093
+        },
+        "fr": {
+          "micro_f1": 0.7186535764375876,
+          "macro_f1": 0.6818375779827194,
+          "samples_f1": 0.3810069678579456
+        }
+      },
+      "per_label_f1": {
+        "Casualties": 0.7854376452362509,
+        "Context": 0.6144101346001584,
+        "Covid-19": 0.7202001819836215,
+        "Displacement": 0.7289143360493283,
+        "Humanitarian Access": 0.6028985507246377,
+        "Information And Communication": 0.5230202578268877,
+        "Shock/Event": 0.41580310880829013
+      },
+      "thresholds": {
+        "Casualties": 0.3,
+        "Context": 0.25,
+        "Covid-19": 0.3,
+        "Displacement": 0.4,
+        "Humanitarian Access": 0.4,
+        "Information And Communication": 0.35,
+        "Shock/Event": 0.25
+      }
+    },
+    "pillars_2d": {
+      "test": {
+        "micro_f1": 0.7045810428119273,
+        "macro_f1": 0.6482320536813889,
+        "samples_f1": 0.5216730808183108
+      },
+      "validation": {
+        "micro_f1": 0.706935862274064,
+        "macro_f1": 0.6738270018216372,
+        "samples_f1": 0.528481497959995
+      },
+      "test_ci": {
+        "micro_f1": [
+          0.689233112566051,
+          0.7207673937783203
+        ],
+        "macro_f1": [
+          0.6232198436004577,
+          0.6714840709619282
+        ]
+      },
+      "by_language": {
+        "en": {
+          "micro_f1": 0.7249984819964782,
+          "macro_f1": 0.6779586072260334,
+          "samples_f1": 0.5294393428648921
+        },
+        "es": {
+          "micro_f1": 0.6666666666666666,
+          "macro_f1": 0.5244684439185088,
+          "samples_f1": 0.5633045445198438
+        },
+        "fr": {
+          "micro_f1": 0.702247191011236,
+          "macro_f1": 0.6636208321778738,
+          "samples_f1": 0.45364126770060686
+        }
+      },
+      "per_label_f1": {
+        "At Risk": 0.53125,
+        "Capacities & Response": 0.7569414780008543,
+        "Humanitarian Conditions": 0.7407598862755234,
+        "Impact": 0.6924174480228292,
+        "Priority Interventions": 0.6982248520710059,
+        "Priority Needs": 0.4697986577181208
+      },
+      "thresholds": {
+        "At Risk": 0.25,
+        "Capacities & Response": 0.45,
+        "Humanitarian Conditions": 0.3,
+        "Impact": 0.3,
+        "Priority Interventions": 0.55,
+        "Priority Needs": 0.35
+      }
+    },
+    "subpillars_1d": {
+      "test": {
+        "micro_f1": 0.5851696397341728,
+        "macro_f1": 0.42721550312743495,
+        "samples_f1": 0.257592515137583
+      },
+      "validation": {
+        "micro_f1": 0.5920523716549903,
+        "macro_f1": 0.44966314613383435,
+        "samples_f1": 0.2594524100686714
+      },
+      "test_ci": {
+        "micro_f1": [
+          0.5673400831263082,
+          0.6022600090183851
+        ],
+        "macro_f1": [
+          0.4076092930512898,
+          0.4421342638117179
+        ]
+      },
+      "by_language": {
+        "en": {
+          "micro_f1": 0.619319299626205,
+          "macro_f1": 0.4147751205175669,
+          "samples_f1": 0.27256976366008107
+        },
+        "es": {
+          "micro_f1": 0.443461781427669,
+          "macro_f1": 0.22795993913086088,
+          "samples_f1": 0.17258800216850803
+        },
+        "fr": {
+          "micro_f1": 0.6117216117216118,
+          "macro_f1": 0.43077572255134106,
+          "samples_f1": 0.30706499052756636
+        }
+      },
+      "per_label_f1": {
+        "Casualties->Dead": 0.5911764705882353,
+        "Casualties->Injured": 0.2727272727272727,
+        "Casualties->Missing": 0.11764705882352941,
+        "Context->Demography": 0.5032258064516129,
+        "Context->Economy": 0.6045016077170418,
+        "Context->Environment": 0.4472573839662447,
+        "Context->Legal & Policy": 0.587183308494784,
+        "Context->Politics": 0.4595744680851064,
+        "Context->Security & Stability": 0.569047619047619,
+        "Context->Socio Cultural": 0.1986754966887417,
+        "Covid-19->Cases": 0.8552380952380952,
+        "Covid-19->Contact Tracing": 0.6627218934911243,
+        "Covid-19->Deaths": 0.8776978417266187,
+        "Covid-19->Hospitalization & Care": 0.23255813953488372,
+        "Covid-19->Prevention Campaign": 0.6626506024096386,
+        "Covid-19->Research And Outlook": 0.0,
+        "Covid-19->Restriction Measures": 0.6605019815059445,
+        "Covid-19->Testing": 0.79375,
+        "Covid-19->Vaccination": 0.8961303462321792,
+        "Displacement->Intentions": 0.3855421686746988,
+        "Displacement->Local Integration": 0.36283185840707965,
+        "Displacement->Pull Factors": 0.19672131147540983,
+        "Displacement->Push Factors": 0.5944700460829493,
+        "Displacement->Type/Numbers/Movements": 0.7299001576458224,
+        "Humanitarian Access->People Facing Humanitarian Access Constraints/Humanitarian Access Gaps": 0.1927710843373494,
+        "Humanitarian Access->Physical Constraints": 0.45484949832775917,
+        "Humanitarian Access->Population To Relief": 0.0,
+        "Humanitarian Access->Relief To Population": 0.24242424242424243,
+        "Information And Communication->Communication Means And Preferences": 0.5319148936170213,
+        "Information And Communication->Information Challenges And Barriers": 0.17777777777777778,
+        "Information And Communication->Knowledge And Info Gaps (Hum)": 0.24806201550387597,
+        "Information And Communication->Knowledge And Info Gaps (Pop)": 0.45901639344262296,
+        "Shock/Event->Hazard & Threats": 0.37585733882030176,
+        "Shock/Event->Mitigating Factors": 0.0,
+        "Shock/Event->Type And Characteristics": 0.3412844036697248,
+        "Shock/Event->Underlying/Aggravating Factors": 0.09406952965235174
+      },
+      "thresholds": {
+        "Casualties->Dead": 0.45,
+        "Casualties->Injured": 0.15,
+        "Casualties->Missing": 0.1,
+        "Context->Demography": 0.25,
+        "Context->Economy": 0.3,
+        "Context->Environment": 0.2,
+        "Context->Legal & Policy": 0.25,
+        "Context->Politics": 0.15,
+        "Context->Security & Stability": 0.25,
+        "Context->Socio Cultural": 0.15,
+        "Covid-19->Cases": 0.6,
+        "Covid-19->Contact Tracing": 0.25,
+        "Covid-19->Deaths": 0.35,
+        "Covid-19->Hospitalization & Care": 0.15,
+        "Covid-19->Prevention Campaign": 0.25,
+        "Covid-19->Research And Outlook": 0.05,
+        "Covid-19->Restriction Measures": 0.3,
+        "Covid-19->Testing": 0.4,
+        "Covid-19->Vaccination": 0.3,
+        "Displacement->Intentions": 0.2,
+        "Displacement->Local Integration": 0.2,
+        "Displacement->Pull Factors": 0.15,
+        "Displacement->Push Factors": 0.3,
+        "Displacement->Type/Numbers/Movements": 0.4,
+        "Humanitarian Access->People Facing Humanitarian Access Constraints/Humanitarian Access Gaps": 0.1,
+        "Humanitarian Access->Physical Constraints": 0.3,
+        "Humanitarian Access->Population To Relief": 0.05,
+        "Humanitarian Access->Relief To Population": 0.3,
+        "Information And Communication->Communication Means And Preferences": 0.3,
+        "Information And Communication->Information Challenges And Barriers": 0.15,
+        "Information And Communication->Knowledge And Info Gaps (Hum)": 0.1,
+        "Information And Communication->Knowledge And Info Gaps (Pop)": 0.35,
+        "Shock/Event->Hazard & Threats": 0.2,
+        "Shock/Event->Mitigating Factors": 0.05,
+        "Shock/Event->Type And Characteristics": 0.25,
+        "Shock/Event->Underlying/Aggravating Factors": 0.05
+      }
+    },
+    "subpillars_2d": {
+      "test": {
+        "micro_f1": 0.5732594619851812,
+        "macro_f1": 0.4146614254909793,
+        "samples_f1": 0.37972357689797437
+      },
+      "validation": {
+        "micro_f1": 0.5830412064289966,
+        "macro_f1": 0.4334282577883666,
+        "samples_f1": 0.3958125897692527
+      },
+      "test_ci": {
+        "micro_f1": [
+          0.5574601662392125,
+          0.5892122336912364
+        ],
+        "macro_f1": [
+          0.3964452161931202,
+          0.4466225688227683
+        ]
+      },
+      "by_language": {
+        "en": {
+          "micro_f1": 0.605158491020851,
+          "macro_f1": 0.4645145983687208,
+          "samples_f1": 0.39014765762993125
+        },
+        "es": {
+          "micro_f1": 0.5156908665105386,
+          "macro_f1": 0.30121873110753694,
+          "samples_f1": 0.3987978845474219
+        },
+        "fr": {
+          "micro_f1": 0.5654515327257663,
+          "macro_f1": 0.46274796993424594,
+          "samples_f1": 0.3286388594547731
+        }
+      },
+      "per_label_f1": {
+        "At Risk->Number Of People At Risk": 0.0,
+        "At Risk->Risk And Vulnerabilities": 0.5312096427034008,
+        "Capacities & Response->International Response": 0.7249255213505462,
+        "Capacities & Response->Local Response": 0.0,
+        "Capacities & Response->National Response": 0.33098591549295775,
+        "Capacities & Response->People Reached/Response Gaps": 0.48152295632698766,
+        "Capacities & Response->Red Cross/Red Crescent": 0.0,
+        "Humanitarian Conditions->Coping Mechanisms": 0.40479041916167663,
+        "Humanitarian Conditions->Living Standards": 0.6479591836734694,
+        "Humanitarian Conditions->Number Of People In Need": 0.35390946502057613,
+        "Humanitarian Conditions->Physical And Mental Well Being": 0.6625802685347344,
+        "Impact->Driver/Aggravating Factors": 0.5301879248300679,
+        "Impact->Impact On People": 0.48771407297096053,
+        "Impact->Impact On Systems, Services And Networks": 0.5503009458297506,
+        "Impact->Number Of People Affected": 0.3114754098360656,
+        "Priority Interventions->Expressed By Humanitarian Staff": 0.6957403651115619,
+        "Priority Interventions->Expressed By Population": 0.043478260869565216,
+        "Priority Needs->Expressed By Humanitarian Staff": 0.41621621621621624,
+        "Priority Needs->Expressed By Population": 0.2909090909090909
+      },
+      "thresholds": {
+        "At Risk->Number Of People At Risk": 0.5,
+        "At Risk->Risk And Vulnerabilities": 0.25,
+        "Capacities & Response->International Response": 0.3,
+        "Capacities & Response->Local Response": 0.05,
+        "Capacities & Response->National Response": 0.25,
+        "Capacities & Response->People Reached/Response Gaps": 0.2,
+        "Capacities & Response->Red Cross/Red Crescent": 0.05,
+        "Humanitarian Conditions->Coping Mechanisms": 0.25,
+        "Humanitarian Conditions->Living Standards": 0.4,
+        "Humanitarian Conditions->Number Of People In Need": 0.25,
+        "Humanitarian Conditions->Physical And Mental Well Being": 0.35,
+        "Impact->Driver/Aggravating Factors": 0.25,
+        "Impact->Impact On People": 0.3,
+        "Impact->Impact On Systems, Services And Networks": 0.3,
+        "Impact->Number Of People Affected": 0.15,
+        "Priority Interventions->Expressed By Humanitarian Staff": 0.5,
+        "Priority Interventions->Expressed By Population": 0.05,
+        "Priority Needs->Expressed By Humanitarian Staff": 0.25,
+        "Priority Needs->Expressed By Population": 0.25
+      }
+    }
+  },
+  "ensemble": {
+    "sectors": {
+      "test": {
+        "micro_f1": 0.7651866151866152,
+        "macro_f1": 0.7468120800290293,
+        "samples_f1": 0.6094947959339291
+      },
+      "validation": {
+        "micro_f1": 0.7619047619047619,
+        "macro_f1": 0.7388856122994326,
+        "samples_f1": 0.6063020708372242
+      },
+      "test_ci": {
+        "micro_f1": [
+          0.7534813306128979,
+          0.7764136461153497
+        ],
+        "macro_f1": [
+          0.7325337941724009,
+          0.7592159461579534
+        ]
+      },
+      "by_language": {
+        "en": {
+          "micro_f1": 0.7778484366719661,
+          "macro_f1": 0.7610116661201226,
+          "samples_f1": 0.6178179847713732
+        },
+        "es": {
+          "micro_f1": 0.7280132750037713,
+          "macro_f1": 0.5996165989209353,
+          "samples_f1": 0.5993106540453857
+        },
+        "fr": {
+          "micro_f1": 0.766529295825121,
+          "macro_f1": 0.7349402763269534,
+          "samples_f1": 0.5964848817175182
+        }
+      },
+      "per_label_f1": {
+        "Agriculture": 0.6634146341463415,
+        "Cross": 0.6112846137830522,
+        "Education": 0.8632603406326034,
+        "Food Security": 0.8382247673586256,
+        "Health": 0.8336293664890467,
+        "Livelihoods": 0.7151051625239006,
+        "Logistics": 0.4774951076320939,
+        "Nutrition": 0.8109756097560976,
+        "Protection": 0.7645027624309392,
+        "Shelter": 0.7772778402699663,
+        "WASH": 0.8597626752966558
+      },
+      "thresholds": {
+        "Agriculture": 0.25,
+        "Cross": 0.35,
+        "Education": 0.35,
+        "Food Security": 0.5,
+        "Health": 0.45,
+        "Livelihoods": 0.45,
+        "Logistics": 0.25,
+        "Nutrition": 0.4,
+        "Protection": 0.4,
+        "Shelter": 0.4,
+        "WASH": 0.4
+      }
+    },
+    "pillars_1d": {
+      "test": {
+        "micro_f1": 0.6718714383405516,
+        "macro_f1": 0.640988222322472,
+        "samples_f1": 0.3385183470457928
+      },
+      "validation": {
+        "micro_f1": 0.6744900197411713,
+        "macro_f1": 0.6423136105066857,
+        "samples_f1": 0.3465633884592204
+      },
+      "test_ci": {
+        "micro_f1": [
+          0.6548533672743942,
+          0.69019541935483
+        ],
+        "macro_f1": [
+          0.6207139093485544,
+          0.6611512003987602
+        ]
+      },
+      "by_language": {
+        "en": {
+          "micro_f1": 0.7054567380162797,
+          "macro_f1": 0.6732406591282876,
+          "samples_f1": 0.3484875154292799
+        },
+        "es": {
+          "micro_f1": 0.5363947239863215,
+          "macro_f1": 0.4316140467700989,
+          "samples_f1": 0.26852472019035867
+        },
+        "fr": {
+          "micro_f1": 0.7347987439337711,
+          "macro_f1": 0.7046887476543064,
+          "samples_f1": 0.38610923803101815
+        }
+      },
+      "per_label_f1": {
+        "Casualties": 0.7713310580204779,
+        "Context": 0.6238494579668644,
+        "Covid-19": 0.738832427322146,
+        "Displacement": 0.7391207319794688,
+        "Humanitarian Access": 0.6192592592592593,
+        "Information And Communication": 0.5621621621621622,
+        "Shock/Event": 0.4323624595469256
+      },
+      "thresholds": {
+        "Casualties": 0.5,
+        "Context": 0.3,
+        "Covid-19": 0.35,
+        "Displacement": 0.4,
+        "Humanitarian Access": 0.4,
+        "Information And Communication": 0.3,
+        "Shock/Event": 0.25
+      }
+    },
+    "pillars_2d": {
+      "test": {
+        "micro_f1": 0.7100144942191661,
+        "macro_f1": 0.6553395833971186,
+        "samples_f1": 0.5243422681340445
+      },
+      "validation": {
+        "micro_f1": 0.7160477275774233,
+        "macro_f1": 0.6842878843956967,
+        "samples_f1": 0.5339600076993225
+      },
+      "test_ci": {
+        "micro_f1": [
+          0.6948319867018611,
+          0.7256382041511695
+        ],
+        "macro_f1": [
+          0.6305195240373906,
+          0.6785987078529582
+        ]
+      },
+      "by_language": {
+        "en": {
+          "micro_f1": 0.7315122431401501,
+          "macro_f1": 0.6867547062373566,
+          "samples_f1": 0.5304583672362354
+        },
+        "es": {
+          "micro_f1": 0.6722708974662562,
+          "macro_f1": 0.5231956920063643,
+          "samples_f1": 0.5701932963191445
+        },
+        "fr": {
+          "micro_f1": 0.7038453795047313,
+          "macro_f1": 0.6714660094022674,
+          "samples_f1": 0.45648460328163637
+        }
+      },
+      "per_label_f1": {
+        "At Risk": 0.5418088737201365,
+        "Capacities & Response": 0.7671176711767118,
+        "Humanitarian Conditions": 0.7451016130502142,
+        "Impact": 0.6973551383000202,
+        "Priority Interventions": 0.6970618034447822,
+        "Priority Needs": 0.4835924006908463
+      },
+      "thresholds": {
+        "At Risk": 0.25,
+        "Capacities & Response": 0.35,
+        "Humanitarian Conditions": 0.4,
+        "Impact": 0.3,
+        "Priority Interventions": 0.55,
+        "Priority Needs": 0.35
+      }
+    },
+    "subpillars_1d": {
+      "test": {
+        "micro_f1": 0.5903261057111635,
+        "macro_f1": 0.4398682978768702,
+        "samples_f1": 0.26360287774101826
+      },
+      "validation": {
+        "micro_f1": 0.5987377039858987,
+        "macro_f1": 0.4666918475599426,
+        "samples_f1": 0.2648087891610521
+      },
+      "test_ci": {
+        "micro_f1": [
+          0.5721780170429036,
+          0.6087313023563147
+        ],
+        "macro_f1": [
+          0.42040545289096976,
+          0.453797942265009
+        ]
+      },
+      "by_language": {
+        "en": {
+          "micro_f1": 0.6217466743782534,
+          "macro_f1": 0.4268048937183059,
+          "samples_f1": 0.279702078824478
+        },
+        "es": {
+          "micro_f1": 0.449874686716792,
+          "macro_f1": 0.25985143578970105,
+          "samples_f1": 0.17351135395552422
+        },
+        "fr": {
+          "micro_f1": 0.622350170112536,
+          "macro_f1": 0.44013302020792366,
+          "samples_f1": 0.3153814661400635
+        }
+      },
+      "per_label_f1": {
+        "Casualties->Dead": 0.6213592233009708,
+        "Casualties->Injured": 0.2644628099173554,
+        "Casualties->Missing": 0.15384615384615385,
+        "Context->Demography": 0.5072046109510087,
+        "Context->Economy": 0.6016073478760046,
+        "Context->Environment": 0.4730290456431535,
+        "Context->Legal & Policy": 0.5974842767295597,
+        "Context->Politics": 0.4604966139954853,
+        "Context->Security & Stability": 0.5769487008660893,
+        "Context->Socio Cultural": 0.23076923076923078,
+        "Covid-19->Cases": 0.8590102707749766,
+        "Covid-19->Contact Tracing": 0.717948717948718,
+        "Covid-19->Deaths": 0.8909090909090909,
+        "Covid-19->Hospitalization & Care": 0.26229508196721313,
+        "Covid-19->Prevention Campaign": 0.6745562130177515,
+        "Covid-19->Research And Outlook": 0.0425531914893617,
+        "Covid-19->Restriction Measures": 0.6528117359413202,
+        "Covid-19->Testing": 0.7925696594427245,
+        "Covid-19->Vaccination": 0.8705882352941177,
+        "Displacement->Intentions": 0.41025641025641024,
+        "Displacement->Local Integration": 0.3375959079283887,
+        "Displacement->Pull Factors": 0.25,
+        "Displacement->Push Factors": 0.5961538461538461,
+        "Displacement->Type/Numbers/Movements": 0.7402799377916018,
+        "Humanitarian Access->People Facing Humanitarian Access Constraints/Humanitarian Access Gaps": 0.12195121951219512,
+        "Humanitarian Access->Physical Constraints": 0.4367816091954023,
+        "Humanitarian Access->Population To Relief": 0.0,
+        "Humanitarian Access->Relief To Population": 0.29535864978902954,
+        "Information And Communication->Communication Means And Preferences": 0.585635359116022,
+        "Information And Communication->Information Challenges And Barriers": 0.16901408450704225,
+        "Information And Communication->Knowledge And Info Gaps (Hum)": 0.2835820895522388,
+        "Information And Communication->Knowledge And Info Gaps (Pop)": 0.4731182795698925,
+        "Shock/Event->Hazard & Threats": 0.39243498817966904,
+        "Shock/Event->Mitigating Factors": 0.0,
+        "Shock/Event->Type And Characteristics": 0.3830570902394107,
+        "Shock/Event->Underlying/Aggravating Factors": 0.1095890410958904
+      },
+      "thresholds": {
+        "Casualties->Dead": 0.4,
+        "Casualties->Injured": 0.2,
+        "Casualties->Missing": 0.1,
+        "Context->Demography": 0.2,
+        "Context->Economy": 0.4,
+        "Context->Environment": 0.2,
+        "Context->Legal & Policy": 0.3,
+        "Context->Politics": 0.2,
+        "Context->Security & Stability": 0.35,
+        "Context->Socio Cultural": 0.1,
+        "Covid-19->Cases": 0.5,
+        "Covid-19->Contact Tracing": 0.35,
+        "Covid-19->Deaths": 0.4,
+        "Covid-19->Hospitalization & Care": 0.25,
+        "Covid-19->Prevention Campaign": 0.25,
+        "Covid-19->Research And Outlook": 0.05,
+        "Covid-19->Restriction Measures": 0.25,
+        "Covid-19->Testing": 0.35,
+        "Covid-19->Vaccination": 0.2,
+        "Displacement->Intentions": 0.2,
+        "Displacement->Local Integration": 0.25,
+        "Displacement->Pull Factors": 0.25,
+        "Displacement->Push Factors": 0.35,
+        "Displacement->Type/Numbers/Movements": 0.35,
+        "Humanitarian Access->People Facing Humanitarian Access Constraints/Humanitarian Access Gaps": 0.1,
+        "Humanitarian Access->Physical Constraints": 0.2,
+        "Humanitarian Access->Population To Relief": 0.05,
+        "Humanitarian Access->Relief To Population": 0.1,
+        "Information And Communication->Communication Means And Preferences": 0.3,
+        "Information And Communication->Information Challenges And Barriers": 0.1,
+        "Information And Communication->Knowledge And Info Gaps (Hum)": 0.1,
+        "Information And Communication->Knowledge And Info Gaps (Pop)": 0.3,
+        "Shock/Event->Hazard & Threats": 0.15,
+        "Shock/Event->Mitigating Factors": 0.05,
+        "Shock/Event->Type And Characteristics": 0.25,
+        "Shock/Event->Underlying/Aggravating Factors": 0.05
+      }
+    },
+    "subpillars_2d": {
+      "test": {
+        "micro_f1": 0.5850142186363336,
+        "macro_f1": 0.42757789256861867,
+        "samples_f1": 0.3891571560196231
+      },
+      "validation": {
+        "micro_f1": 0.5950788892914787,
+        "macro_f1": 0.44640394071150613,
+        "samples_f1": 0.4038986999791453
+      },
+      "test_ci": {
+        "micro_f1": [
+          0.570355210847248,
+          0.6013321028276011
+        ],
+        "macro_f1": [
+          0.4111247992827969,
+          0.46024338009186655
+        ]
+      },
+      "by_language": {
+        "en": {
+          "micro_f1": 0.6171160327395282,
+          "macro_f1": 0.47637147173856886,
+          "samples_f1": 0.3977248951211523
+        },
+        "es": {
+          "micro_f1": 0.5303791685701233,
+          "macro_f1": 0.30432666960981797,
+          "samples_f1": 0.4143283099791428
+        },
+        "fr": {
+          "micro_f1": 0.5737166324435319,
+          "macro_f1": 0.47122496450691714,
+          "samples_f1": 0.33679264468205805
+        }
+      },
+      "per_label_f1": {
+        "At Risk->Number Of People At Risk": 0.0,
+        "At Risk->Risk And Vulnerabilities": 0.5452218430034129,
+        "Capacities & Response->International Response": 0.7278087127415657,
+        "Capacities & Response->Local Response": 0.0,
+        "Capacities & Response->National Response": 0.3626062322946176,
+        "Capacities & Response->People Reached/Response Gaps": 0.5226960110041265,
+        "Capacities & Response->Red Cross/Red Crescent": 0.0,
+        "Humanitarian Conditions->Coping Mechanisms": 0.42201834862385323,
+        "Humanitarian Conditions->Living Standards": 0.6615384615384615,
+        "Humanitarian Conditions->Number Of People In Need": 0.4083044982698962,
+        "Humanitarian Conditions->Physical And Mental Well Being": 0.6821663019693655,
+        "Impact->Driver/Aggravating Factors": 0.5347572815533981,
+        "Impact->Impact On People": 0.49730820995962316,
+        "Impact->Impact On Systems, Services And Networks": 0.5546875,
+        "Impact->Number Of People Affected": 0.3616,
+        "Priority Interventions->Expressed By Humanitarian Staff": 0.6941798941798942,
+        "Priority Interventions->Expressed By Population": 0.0,
+        "Priority Needs->Expressed By Humanitarian Staff": 0.42053789731051344,
+        "Priority Needs->Expressed By Population": 0.30097087378640774
+      },
+      "thresholds": {
+        "At Risk->Number Of People At Risk": 0.5,
+        "At Risk->Risk And Vulnerabilities": 0.25,
+        "Capacities & Response->International Response": 0.3,
+        "Capacities & Response->Local Response": 0.05,
+        "Capacities & Response->National Response": 0.15,
+        "Capacities & Response->People Reached/Response Gaps": 0.3,
+        "Capacities & Response->Red Cross/Red Crescent": 0.05,
+        "Humanitarian Conditions->Coping Mechanisms": 0.3,
+        "Humanitarian Conditions->Living Standards": 0.4,
+        "Humanitarian Conditions->Number Of People In Need": 0.2,
+        "Humanitarian Conditions->Physical And Mental Well Being": 0.3,
+        "Impact->Driver/Aggravating Factors": 0.25,
+        "Impact->Impact On People": 0.25,
+        "Impact->Impact On Systems, Services And Networks": 0.4,
+        "Impact->Number Of People Affected": 0.15,
+        "Priority Interventions->Expressed By Humanitarian Staff": 0.55,
+        "Priority Interventions->Expressed By Population": 0.05,
+        "Priority Needs->Expressed By Humanitarian Staff": 0.2,
+        "Priority Needs->Expressed By Population": 0.25
+      }
+    }
+  }
+}
