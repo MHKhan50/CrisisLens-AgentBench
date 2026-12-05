@@ -80,9 +80,22 @@ def _loader(tok, texts: List[str], y, batch: int, max_len: int, shuffle: bool, s
     return DataLoader(_Encoded(enc, y), batch_sampler=batches, collate_fn=collate, num_workers=2), order
 
 
+def label_pos_weight(y: np.ndarray, mode: str = "none", cap: float = 30.0):
+    """Per-label weight on positive examples, to give rare labels more say in the loss.
+    "sqrt": sqrt(negatives / positives), clipped to [1, cap]; "none": no weighting."""
+    if mode == "none":
+        return None
+    if mode != "sqrt":
+        raise ValueError(f"unknown pos_weight mode {mode!r}")
+    y = np.asarray(y, dtype=float)
+    pos = y.sum(axis=0)
+    neg = len(y) - pos
+    return np.clip(np.sqrt(neg / np.maximum(pos, 1.0)), 1.0, cap).astype(np.float32)
+
+
 def train_predict(train: pd.DataFrame, evals: Dict[str, pd.DataFrame], y_train: np.ndarray, n_labels: int,
                   seed: int, model_name: str = "xlm-roberta-base", epochs: int = 2, lr: float = 3e-5,
-                  batch: int = 32, max_len: int = 256, log=print) -> Dict[str, np.ndarray]:
+                  batch: int = 32, max_len: int = 256, log=print, pos_weight: str = "none") -> Dict[str, np.ndarray]:
     """Fine-tune one encoder with a multi-label head; return sigmoid probabilities for every frame in ``evals``."""
     import torch
     from transformers import AutoModelForSequenceClassification, AutoTokenizer, get_linear_schedule_with_warmup
@@ -99,7 +112,10 @@ def train_predict(train: pd.DataFrame, evals: Dict[str, pd.DataFrame], y_train: 
     opt = torch.optim.AdamW(model.parameters(), lr=lr, weight_decay=0.01)
     sched = get_linear_schedule_with_warmup(opt, int(0.06 * steps), steps)
     scaler = torch.amp.GradScaler("cuda", enabled=dev.type == "cuda")
-    lossf = torch.nn.BCEWithLogitsLoss()
+    pw = label_pos_weight(y_train, pos_weight)
+    lossf = torch.nn.BCEWithLogitsLoss(pos_weight=None if pw is None else torch.tensor(pw, dtype=torch.float32, device=dev))
+    if pw is not None:
+        log(f"pos_weight={pos_weight}: min {pw.min():.2f}, median {np.median(pw):.2f}, max {pw.max():.2f}")
     model.train(); t0 = time.time(); step = 0
     for ep in range(epochs):
         for b in dl:

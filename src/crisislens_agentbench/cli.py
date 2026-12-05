@@ -44,6 +44,9 @@ def build_parser():
     nx.add_argument("--batch", type=int, default=32)
     nx.add_argument("--lr", type=float, default=3e-5)
     nx.add_argument("--model", default="xlm-roberta-base")
+    nx.add_argument("--pos-weight", choices=("none", "sqrt"), default="none",
+                    help="weight positive examples of rare labels in the loss (sqrt of negatives/positives)")
+    nx.add_argument("--no-baseline", action="store_true", help="skip re-running TF-IDF (its results are in the README)")
     return parser
 
 def main():
@@ -110,9 +113,11 @@ def main():
         log = lambda m: print(m, flush=True)
         summary = run(df, str(out / "xlmr"), seeds=tuple(int(x) for x in args.seeds.split(",")), n_boot=args.n_boot,
                       log=log, model_name=args.model, epochs=args.epochs, lr=args.lr, batch=args.batch,
-                      max_len=args.max_len)
-        baseline = run_all(df, str(out / "runs"), TASKS, args.n_boot, tag="grouped")   # TF-IDF on the same split
+                      max_len=args.max_len, pos_weight=args.pos_weight)
+        baseline = {} if args.no_baseline else run_all(df, str(out / "runs"), TASKS, args.n_boot, tag="grouped")
         label = model_label(args.model)
+        if args.pos_weight != "none":
+            label += f", pos_weight {args.pos_weight}"
         md = (f"# HumSet: {label} ({args.epochs} epochs) vs TF-IDF, document-grouped split\n\n"
               + compare_markdown(summary, baseline, label))
         (out / "xlmr.md").write_text(md, encoding="utf-8")
