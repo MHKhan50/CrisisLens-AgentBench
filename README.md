@@ -1,4 +1,4 @@
-# CrisisLens-AgentBench v0.1
+# crisislens-humanitarian-text-classification v0.1
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24429734.svg)](https://doi.org/10.5281/zenodo.24429734)
 
@@ -223,7 +223,7 @@ Code: MIT. Dataset licences remain separate; check terms before use.
 ```bibtex
 @software{hussain2026crisislens,
   author    = {Hussain, Muzammal},
-  title     = {{CrisisLens-AgentBench}: dataset audit and document-grouped baselines for multilingual
+  title     = {{crisislens-humanitarian-text-classification}: dataset audit and document-grouped baselines for multilingual
                humanitarian text classification ({HumSet})},
   year      = {2026},
   version   = {0.1.2},

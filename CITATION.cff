@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "CrisisLens-AgentBench: dataset audit and document-grouped baselines for multilingual humanitarian text classification (HumSet)"
+title: "crisislens-humanitarian-text-classification: dataset audit and document-grouped baselines for multilingual humanitarian text classification (HumSet)"
 authors:
   - family-names: Hussain
     given-names: Muzammal
@@ -10,7 +10,7 @@ version: 0.1.2
 doi: 10.5281/zenodo.24429734
 date-released: 2026-11-21
 license: MIT
-repository-code: "https://github.com/MHKhan50/CrisisLens-AgentBench"
+repository-code: "https://github.com/MHKhan50/crisislens-humanitarian-text-classification"
 keywords:
   - humanitarian NLP
   - multilingual text classification
