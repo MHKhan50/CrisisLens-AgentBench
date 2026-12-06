@@ -171,6 +171,32 @@ The values are micro-F1 / macro-F1 of the three-seed ensemble.
   models on macro-F1 for the two fine-grained tasks by 0.03–0.05.
 - The natural next run is therefore weighted mBERT.
 
+### Weighted mBERT (v0.4b): the 2 × 2 comparison
+
+The run suggested above: mBERT with the same √ weights, 4 epochs, seeds 0–2, run on 6 December 2026; report in
+[`results/kaggle-2026-12-06-mbert-weighted/`](results/kaggle-2026-12-06-mbert-weighted/).
+
+| Task | XLM-R | XLM-R, weighted | mBERT | mBERT, weighted |
+|---|---|---|---|---|
+| sectors | 0.763 / 0.745 | 0.753 / 0.744 | **0.765** / **0.747** | 0.755 / 0.745 |
+| pillars_1d | 0.665 / 0.636 | 0.658 / 0.635 | **0.672** / 0.641 | 0.668 / **0.644** |
+| pillars_2d | 0.707 / 0.654 | 0.701 / 0.654 | **0.710** / **0.655** | 0.705 / 0.651 |
+| subpillars_1d | 0.578 / 0.432 | 0.573 / 0.494 | 0.590 / 0.440 | **0.599** / **0.496** |
+| subpillars_2d | 0.578 / 0.415 | 0.565 / **0.459** | **0.585** / 0.428 | 0.577 / 0.456 |
+
+Micro-F1 / macro-F1 of the three-seed ensemble. Weighted mBERT intervals and per-language scores are in the report.
+
+- **The weighting result replicates on a second encoder.** For mBERT, macro-F1 rises by 0.056 (subpillars_1d) and
+  0.028 (subpillars_2d); for XLM-R by 0.062 and 0.044. Coarse tasks are unchanged within ±0.004 for both.
+- **Weighted mBERT is the best single setting for the fine-grained tasks.** On subpillars_1d it has the highest
+  micro-F1 (0.599) and macro-F1 (0.496) of all four, so here weighting did not cost overall accuracy at all. On
+  subpillars_2d it is level with weighted XLM-R (0.456 against 0.459 macro).
+- **The cost on frequent labels stays small:** micro-F1 changes by −0.010 to +0.009 against unweighted mBERT.
+- **Spanish remains the weak language** (subpillars_1d micro-F1: Spanish 0.460, English 0.632, French 0.632), though
+  weighted mBERT narrows the gap against weighted XLM-R (Spanish 0.423).
+- The four runs are separate trainings on the same split and seeds, not a paired test on shared predictions; seeds
+  agree closely (SD ≤ 0.010 for weighted mBERT).
+
 ## Critical limitations
 1. Bundled data is fictional and tests software execution only.
 2. Synthetic metrics are not evidence of real-world accuracy.
